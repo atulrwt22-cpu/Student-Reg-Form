@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Registration Form</title>
+        <link rel="stylesheet" type="text/css" href="bootstrap/bootstrap.min.css">
+        <script src="bootstrap/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" type="text/css" href="css/style.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="card registration-card">
+                <!-- Header -->
+                <div class="form-header">
+                    <h2>Student Registration</h2>
+                    <p class="mb-0">
+                        Please fill in the details to register as a student.
+                    </p>
+                </div>
+                <!-- Form Body -->
+                <div class="form-body">
+                    <form action="#" method="POST">
+                        <!-- Personal Details -->
+                        <h5 class="section-title">
+                            Personal Information
+                        </h5>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <label class="form-label" for="stName">
+                                    Full Name
+                                </label>
+                                <input type="text" class="form-control"
+                                id="stName" name="stName"
+                                placeholder="Enter your full name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="stDOB">
+                                    Date of Birth
+                                </label>
+                                <input type="date" class="form-control"
+                                id="stDOB" name="stDOB" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label d-block">
+                                    Gender
+                                </label>
+                                <div class="form-check form-check-inline">
+                                    <input type="radio" class="form-check-input"
+                                    name="gender" id="male" value="Male" required>
+                                    <label class="form-check-label" for="male">
+                                        Male
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input type="radio" class="form-check-input"
+                                    name="gender" id="female" value="Female">
+                                    <label class="form-check-label" for="female">
+                                        Female
+                                    </label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input type="radio" class="form-check-input" name="gender" id="other" value="Other">
+                                    <label class="form-check-label" for="other">
+                                        Other
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="stCourse">
+                                    Select Course
+                                </label>
+                                <select class="form-select" id="stCourse" name="stCourse" required>
+                                    <option value="">Choose Course</option>
+                                    <option value="BCA">BCA</option>
+                                    <option value="MCA">MCA</option>
+                                    <option value="BBA">BBA</option>
+                                    <option value="MBA">MBA</option>
+                                    <option value="BA">BA</option>
+                                    <option value="B.Tech">B.Tech</option>
+                                </select>
+                            </div>
+                        </div>
+                        <!-- Contact Details -->
+                        <h5 class="section-title">
+                            Contact Information
+                        </h5>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <label class="form-label" for="stPhone">
+                                    Phone Number
+                                </label>
+                                <input type="tel" class="form-control"
+                                id="stPhone" name="stPhone"
+                                placeholder="Enter phone number"
+                                pattern="[0-9]{10}" maxlength="10" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="stEmail">
+                                    Email Address
+                                </label>
+                                <input type="email" class="form-control"
+                                id="stEmail" name="stEmail"
+                                placeholder="example@gmail.com" required>
+                            </div>
+                        </div>
+                        <!-- Address Details -->
+                        <h5 class="section-title">
+                            Address Information
+                        </h5>
+                        <div class="row g-3 mb-4">
+                            <div class="col-12">
+                                <label class="form-label" for="stAddress">
+                                    Full Address
+                                </label>
+                                <textarea class="form-control"
+                                id="stAddress" name="stAddress"
+                                rows="3" placeholder="Enter your complete address"
+                                required></textarea>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label" for="stCity">
+                                    City
+                                </label>
+                                <input type="text" class="form-control"
+                                id="stCity" name="stCity"
+                                placeholder="Enter city" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label" for="stState">
+                                    State
+                                </label>
+                                <input type="text" class="form-control"
+                                id="stState" name="stState"
+                                placeholder="Enter state" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label" for="stCountry">
+                                    Country
+                                </label>
+                                <input type="text" class="form-control"
+                                id="stCountry" name="stCountry"
+                                placeholder="Enter country" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label" for="stPin">
+                                    Pin Code
+                                </label>
+                                <input type="text" class="form-control"
+                                id="stPin" name="stPin"
+                                placeholder="Enter pin code"
+                                pattern="[0-9]{6}" maxlength="6" required>
+                            </div>
+                        </div>
+                        <!-- Buttons -->
+                        <div class="text-center mt-4">
+                            <button type="submit" class="btn btn-primary me-2">
+                                Register Now
+                            </button>
+                            <button type="reset" class="btn btn-outline-danger">
+                                Reset Form
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
